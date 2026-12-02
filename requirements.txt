@@ -1,0 +1,9 @@
+# Streamlit Community Cloud dependencies
+# The full local resolution remains in requirements-locked.txt and uv.lock.
+-e .
+streamlit>=1.68.0
+langchain>=1.5.2
+langchain-deepseek>=1.2.1
+python-dotenv>=1.2.4
+pydantic>=2.14.4
+socksio>=1.0.0
